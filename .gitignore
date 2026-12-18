@@ -12,3 +12,4 @@ dist/
 # Editor / tooling
 *.tmp-*
 *.recovery-backup
+.zcode/
